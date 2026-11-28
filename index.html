@@ -1,20 +1,196 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="fr">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-  <title>Spoon-Knife</title>
-  <LINK href="styles.css" rel="stylesheet" type="text/css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pronostic Pro Sénégal</title>
+  <meta name="theme-color" content="#d71920">
+  <meta name="description" content="Matchs du jour, pronostics football et résultats sur Pronostic Pro Sénégal.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f5f7;
+      color: #1b1b1b;
+    }
+
+    header {
+      background: #d71920;
+      color: white;
+      padding: 20px 16px;
+    }
+
+    .brand {
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    .brand span {
+      color: #ffdf00;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      margin-top: 6px;
+      opacity: 0.95;
+    }
+
+    .top-banner {
+      background: #ffdf00;
+      color: #222;
+      padding: 14px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 16px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .section-title {
+      font-size: 19px;
+      margin: 18px 0 12px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .menu-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px 12px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      font-weight: bold;
+      border-bottom: 4px solid #d71920;
+    }
+
+    .menu-card .icon {
+      font-size: 28px;
+      display: block;
+      margin-bottom: 9px;
+    }
+
+    .match-box {
+      background: white;
+      border-radius: 12px;
+      padding: 18px;
+      text-align: center;
+      margin-top: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .match-box p {
+      color: #666;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .button {
+      display: block;
+      background: #d71920;
+      color: white;
+      text-decoration: none;
+      text-align: center;
+      padding: 14px;
+      margin-top: 18px;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    .button:active {
+      background: #a50e15;
+    }
+
+    footer {
+      text-align: center;
+      color: #777;
+      padding: 25px 12px;
+      font-size: 12px;
+    }
+
+    .yellow {
+      color: #d4a900;
+    }
+  </style>
 </head>
 
 <body>
 
-<img src="forkit.gif" id="octocat" alt="" />
+  <header>
+    <div class="brand">⚽ PRONOSTIC <span>PRO</span></div>
+    <div class="subtitle">SÉNÉGAL • Votre passion, vos pronostics</div>
+  </header>
 
-<!-- Feel free to change this text here -->
-<p>
-  Fork me? Fork you, @octocat!
-</p>
+  <div class="top-banner">
+    🔴🟡 MATCHS • PRONOSTICS • RÉSULTATS
+  </div>
+
+  <main>
+
+    <h2 class="section-title">Bienvenue sur Pronostic Pro</h2>
+
+    <div class="menu">
+      <div class="menu-card">
+        <span class="icon">⚽</span>
+        Matchs du jour
+      </div>
+
+      <div class="menu-card">
+        <span class="icon">🎯</span>
+        Pronostics gratuits
+      </div>
+
+      <div class="menu-card">
+        <span class="icon">🏆</span>
+        Compétitions
+      </div>
+
+      <div class="menu-card">
+        <span class="icon">📊</span>
+        Résultats
+      </div>
+    </div>
+
+    <h2 class="section-title">Matchs du jour</h2>
+
+    <div class="match-box">
+      <p>
+        Les matchs du jour et leurs pronostics seront affichés ici
+        dès que nous connecterons l'application à l'API football.
+      </p>
+    </div>
+
+    <h2 class="section-title">Pronostics gratuits</h2>
+
+    <div class="match-box">
+      <p>
+        Retrouvez bientôt nos analyses, nos pronostics et
+        les meilleures sélections football.
+      </p>
+    </div>
+
+    <a class="button" href="https://pronosticprosenegal.com">
+      🌐 Visiter notre site
+    </a>
+
+  </main>
+
+  <footer>
+    © 2026 Pronostic Pro Sénégal<br>
+    Les pronostics sont indicatifs. Jouez responsablement.
+  </footer>
 
 </body>
 </html>
